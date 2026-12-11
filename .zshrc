@@ -1,6 +1,6 @@
 export ZSH="$HOME/.oh-my-zsh"
 ZSH_THEME="robbyrussell"
-plugins=(git)
+plugins=(git docker docker-compose extract fzf)
 source "$ZSH/oh-my-zsh.sh"
 
 export LANG=en_US.UTF-8
@@ -19,6 +19,11 @@ source ~/.aliases
 export PATH="$HOME/.local/bin:$PATH"
 
 # Node (nvm, .nvmrc handling) is managed by Herd, which adds its own lines.
+
+# Brew-installed plugins (not bundled with oh-my-zsh). Syntax highlighting must load last.
+for p in zsh-autosuggestions zsh-syntax-highlighting; do
+  [ -f "/opt/homebrew/share/$p/$p.zsh" ] && source "/opt/homebrew/share/$p/$p.zsh"
+done
 
 # machine-specific, untracked (installer lines, work paths)
 [ -f ~/.zshrc.local ] && source ~/.zshrc.local
