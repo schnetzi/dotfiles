@@ -27,13 +27,7 @@ if [ ! -d "$HOME/.oh-my-zsh" ]; then
     sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 fi
 
-# 4. nvm, latest release tag (official git install; the nvm installer would edit .zshrc, git clone does not)
-if [ ! -d "$HOME/.nvm" ]; then
-  git clone https://github.com/nvm-sh/nvm.git "$HOME/.nvm"
-  git -C "$HOME/.nvm" checkout "$(git -C "$HOME/.nvm" describe --abbrev=0 --tags --match 'v[0-9]*' "$(git -C "$HOME/.nvm" rev-list --tags --max-count=1)")"
-fi
-
-# 5. Local git identity (work email, signing key): never committed
+# 4. Local git identity (work email, signing key): never committed
 if [ ! -f "$HOME/.gitconfig.local" ]; then
   cp .gitconfig.local.example "$HOME/.gitconfig.local"
   echo "Edit ~/.gitconfig.local (email, signing key)."
