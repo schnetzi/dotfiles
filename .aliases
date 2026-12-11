@@ -1,26 +1,24 @@
-# Git aliases
+# git
 alias ga='git add'
 alias gb='git branch'
 alias gc='git commit'
+alias gca='git commit --amend --no-edit'
 alias go='git checkout'
 alias gs='git status'
 alias gu='git push -u origin HEAD'
+alias gf='git push --force-with-lease'
 alias gclear='git remote prune origin'
+alias greset='git clean -fd && git reset --hard'
 
-# Easier navigation
-alias ..="cd .."
-alias ...="cd ../.."
-alias p="cd ~/projects"
+# navigation
+alias ..='cd ..'
+alias ...='cd ../..'
+alias p='cd ~/projects'
 
-# Reload the shell (i.e. invoke as a login shell)
-alias reload="exec ${SHELL} -l"
+# shell / system
+alias reload='exec ${SHELL} -l'
+alias localip='ipconfig getifaddr en0'
+alias update='brew update; brew upgrade; brew cleanup; npm install npm -g; npm update -g'
 
-# Get macOS software updates and update homebrew, npm, and their installed packages
-alias update='sudo softwareupdate -i -a; brew update; brew upgrade; brew cleanup; npm install npm -g; npm update -g'
-
-# local IP
-alias localip="ipconfig getifaddr en0"
-
-# xdebug
-alias dix="phpbrew ext disable xdebug"
-alias enx="phpbrew ext enable xdebug"
+# docker
+alias dps='docker run --rm -ti -v /var/run/docker.sock:/var/run/docker.sock quay.io/vektorlab/ctop:latest'
