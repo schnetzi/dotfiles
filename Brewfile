@@ -6,6 +6,13 @@ brew "gnupg"
 brew "pinentry-mac"
 brew "dopplerhq/doppler/doppler"
 
+# search, files, JSON, linting
+brew "ripgrep"
+brew "fd"
+brew "bat"
+brew "jq"
+brew "shellcheck"
+
 # AI CLIs
 brew "codex"
 brew "gemini-cli"
