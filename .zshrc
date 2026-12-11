@@ -9,7 +9,7 @@ export GPG_TTY=$(tty)
 source ~/.aliases
 
 # PATH (earlier entries win)
-export PATH="$HOME/.local/bin:$HOME/.spin/bin:$HOME/.composer/vendor/bin:$PATH"
+export PATH="$HOME/.local/bin:$HOME/.spin/bin:$PATH"
 
 # nvm
 export NVM_DIR="$HOME/.nvm"

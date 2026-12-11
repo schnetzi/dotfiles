@@ -11,4 +11,5 @@ brew "codex"
 brew "gemini-cli"
 
 # Casks: add the apps you want here.
-# Host PHP comes from Herd (cask "herd"), not brew.
+# PHP, Composer and local sites come from Herd, not brew.
+cask "herd"
