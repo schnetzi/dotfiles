@@ -1,0 +1,8 @@
+# Copy to ~/.gitconfig.local. Never commit real values.
+[user]
+	email = you@example.com
+	signingkey = <GPG key id>
+[commit]
+	gpgsign = true
+[gpg]
+	program = /opt/homebrew/bin/gpg

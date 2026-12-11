@@ -1,7 +1,10 @@
 [user]
-	name = schnetzi
+	name = Paul Schnetzinger
 	email = schnetzi@users.noreply.github.com
 [core]
+	excludesfile = ~/.gitignore_global
 	autocrlf = input
-	editor = vim
-	excludesfile = /Users/paul/.gitignore_global
+[rebase]
+	autoStash = true
+[include]
+	path = ~/.gitconfig.local

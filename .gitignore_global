@@ -39,3 +39,7 @@ Thumbs.db
 # IDE Settings #
 ################
 .idea
+.aiignore
+
+# Claude Code #
+**/.claude/settings.local.json

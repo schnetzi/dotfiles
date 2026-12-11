@@ -1,8 +1,9 @@
-" settings for git
+" git commit messages only: wrap at 72, rulers at 51 and 73
 " ==============
-set textwidth=72
-set colorcolumn=+1
-set colorcolumn+=51
+augroup gitcommit_settings
+  autocmd!
+  autocmd FileType gitcommit setlocal textwidth=72 colorcolumn=51,73
+augroup END
 
 " custom settings
 " ===============
