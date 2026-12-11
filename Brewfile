@@ -13,6 +13,11 @@ brew "bat"
 brew "jq"
 brew "shellcheck"
 
+# shell plugins (sourced from .zshrc)
+brew "fzf"
+brew "zsh-autosuggestions"
+brew "zsh-syntax-highlighting"
+
 # AI CLIs
 brew "codex"
 brew "gemini-cli"
