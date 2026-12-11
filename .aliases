@@ -2,11 +2,11 @@
 alias ga='git add'
 alias gb='git branch'
 alias gc='git commit'
-alias gca='git commit --amend --no-edit'
+alias gamend='git commit --amend --no-edit'
 alias go='git checkout'
 alias gs='git status'
 alias gu='git push -u origin HEAD'
-alias gf='git push --force-with-lease'
+alias gpf='git push --force-with-lease'
 alias gclear='git remote prune origin'
 alias greset='git clean -fd && git reset --hard'
 

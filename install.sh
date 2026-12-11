@@ -19,7 +19,7 @@ fi
 
 # 2. Symlinks (existing real files are moved to *.bak, so a fresh Mac's default .zshrc is replaced)
 mkdir -p "$HOME/.gnupg" && chmod 700 "$HOME/.gnupg"
-for f in .zshrc .zprofile .aliases .vimrc .gitconfig .gitignore_global .gnupg/gpg-agent.conf .gnupg/gpg.conf; do link "$f"; done
+for f in .zshrc .zprofile .aliases .vimrc .gitconfig .gitignore_global .gnupg/gpg-agent.conf; do link "$f"; done
 
 # 3. oh-my-zsh (KEEP_ZSHRC: never touch our synced .zshrc; no shell switch, no zsh launch)
 if [ ! -d "$HOME/.oh-my-zsh" ]; then

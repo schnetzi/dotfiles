@@ -16,7 +16,7 @@ typeset -U path PATH            # keep PATH entries unique
 source ~/.aliases
 
 # PATH (earlier entries win)
-export PATH="$HOME/.local/bin:$HOME/.spin/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 # Node (nvm, .nvmrc handling) is managed by Herd, which adds its own lines.
 

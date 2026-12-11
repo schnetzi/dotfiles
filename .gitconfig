@@ -4,7 +4,23 @@
 [core]
 	excludesfile = ~/.gitignore_global
 	autocrlf = input
+	editor = vim
+[init]
+	defaultBranch = main
+[pull]
+	ff = only
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
 [rebase]
+	autoSquash = true
 	autoStash = true
+[rerere]
+	enabled = true
+[merge]
+	conflictstyle = zdiff3
+[diff]
+	algorithm = histogram
 [include]
 	path = ~/.gitconfig.local
