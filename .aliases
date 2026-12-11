@@ -22,3 +22,7 @@ alias update='brew update; brew upgrade; brew cleanup; npm install npm -g; npm u
 
 # docker
 alias dps='docker run --rm -ti -v /var/run/docker.sock:/var/run/docker.sock quay.io/vektorlab/ctop:latest'
+
+# convenience
+alias ll='ls -lAhG'
+mkcd() { mkdir -p -- "$1" && cd -- "$1"; }
