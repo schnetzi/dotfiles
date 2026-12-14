@@ -33,4 +33,7 @@ if [ ! -f "$HOME/.gitconfig.local" ]; then
   echo "Edit ~/.gitconfig.local (email, signing key)."
 fi
 
+# 5. pick up the symlinked gpg-agent.conf (pinentry-mac)
+gpgconf --kill gpg-agent 2>/dev/null || true
+
 echo "Done. Restore ~/.ssh and your GPG key from your password manager, then open a new terminal."
